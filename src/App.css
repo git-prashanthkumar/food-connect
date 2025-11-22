@@ -1,0 +1,177 @@
+/* ---------- GLOBAL ---------- */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+h2 {
+  font-weight: 600;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background: linear-gradient(90deg, #ff934f, #ff5e62);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-links a {
+  color: white;
+  margin-left: 20px;
+  font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+/* ---------- FORM BOX ---------- */
+.form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  width: 380px;
+  margin: 40px auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  transition: 0.25s;
+  font-size: 15px;
+}
+
+.form-box input:focus {
+  border-color: #ff7b5c;
+  outline: none;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #ff6c48;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #ff5733;
+}
+
+/* ---------- FOOD CARDS ---------- */
+.food-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 30px;
+  padding-bottom: 20px;
+}
+
+.food-card {
+  background: white;
+  padding: 18px;
+  width: 260px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.food-card h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.food-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.food-card button {
+  padding: 10px;
+  width: 100%;
+  background: #0078ff;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.food-card button:hover {
+  background: #005fcc;
+}
+
+/* ---------- HOME LANDING PAGE ---------- */
+.home-container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.home-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+}
+
+.home-sub {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #666;
+}
+
+.home-btns {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home-btns a {
+  background: #ff6c48;
+  padding: 14px 24px;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.home-btns a:hover {
+  background: #ff5733;
+}
+
+/* ---------- STYLES---------- */
